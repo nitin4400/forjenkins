@@ -49,6 +49,7 @@
 	</dependencies>
 
 	<build>
+	<finalName>Jenkinstest</finalName>
 		<plugins>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
